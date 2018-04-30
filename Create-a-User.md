@@ -4,7 +4,7 @@ bla bla
 
 |Field|Data Type|Required|Length|Details|
 |---|---|---|---|---|
-|username|STRING|x|bla|
-|name|STRING|x|bla|bla|
-|email|STRING|x|bla|bla|
-|status|STRING||bla|bla|
+|username|STRING|Yes|2-50 chars|x|
+|name|STRING|Yes||bla|
+|email|STRING|x||bla|
+|status|STRING|Yes||bla|
