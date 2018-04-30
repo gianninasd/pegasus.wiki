@@ -2,6 +2,9 @@ bla bla
 
 /users/v1/user
 
-|Field|Data Type|Details|
+|Field|Data Type|Restrictions|Details|
 |---|---|---|
-|id|INT|bla|
+|username|STRING||bla|
+|name|STRING||bla|
+|email|STRING||bla|
+|status|STRING||bla|
