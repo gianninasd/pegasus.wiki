@@ -1,4 +1,4 @@
-Perform a GET on the path below using a valid id and user object will be returned in json format.
+Perform a GET on the path below using a valid id and a user object will be returned in json format.
 
 /users/v1/user/{id}
 ```
