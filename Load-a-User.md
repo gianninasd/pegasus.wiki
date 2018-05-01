@@ -5,7 +5,7 @@ Perform a GET on the path below using a valid id and user object will be returne
 {
     "id": "dd7262ad-f713-4d36-bcb3-fe9b5e75a74d",
     "userName": "mary",
-    "name": "Mary K.",
+    "name": "Mary Kane",
     "email": "mary@gmail.com",
     "statusCode": "ENABLED",
     "createdBy": "SYSTEM",
