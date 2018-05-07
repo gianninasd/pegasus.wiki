@@ -4,7 +4,7 @@ Perform a POST to the path below with a json object using the fields specified b
 
 |Field|Data Type|Required|Length|Details|
 |---|---|---|---|---|
-|username|STRING|Yes|2-50|Allowable characters: alphanumeric, dash, period, underscore|
+|userName|STRING|Yes|2-50|Allowable characters: alphanumeric, dash, period, underscore|
 |name|STRING|Yes|1-50||
 |email|STRING|Yes|1-255||
 |status|STRING|Yes|1-10|Enumeration, must be one of these: ENABLED, PENDING, DISABLED|
