@@ -19,7 +19,22 @@ Perform a POST to the path below with a json object using the fields specified b
 }
 ```
 
-#### Sample Response
+#### Sample Successful Response
 ```
 x
+```
+#### Sample Error Response
+```
+{
+    "error": {
+        "code": "2001",
+        "message": "Some fields contain errors",
+        "details": [
+            {
+                "field": "statusCode",
+                "message": "Must be one of the following: ENABLED, DISABLED, PENDING"
+            }
+        ]
+    }
+}
 ```
