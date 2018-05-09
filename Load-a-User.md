@@ -7,7 +7,7 @@ Perform a GET on the path below using a valid id and a user object will be retur
     "userName": "mary",
     "name": "Mary Kane",
     "email": "mary@gmail.com",
-    "statusCode": "ENABLED",
+    "status": "ENABLED",
     "createdBy": "SYSTEM",
     "creationDate": "2018-04-22T03:26:00.000+0000"
 }
