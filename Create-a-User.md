@@ -15,7 +15,7 @@ Perform a POST to the path below with a json object using the fields specified b
     "userName": "mary",
     "name": "Mary Kane",
     "email": "mary@gmail.com",
-    "statusCode": "PENDING"
+    "status": "PENDING"
 }
 ```
 
@@ -31,7 +31,7 @@ x
         "message": "Some fields contain errors",
         "details": [
             {
-                "field": "statusCode",
+                "field": "status",
                 "message": "Must be one of the following: ENABLED, DISABLED, PENDING"
             }
         ]
