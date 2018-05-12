@@ -37,6 +37,7 @@ This will be a full user object
 }
 ```
 #### Sample Error Response
+This will be an error object, with optionally some details depending on the error
 ```
 {
     "error": {
