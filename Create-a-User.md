@@ -21,7 +21,19 @@ Perform a POST to the path below with a json object using the fields specified b
 
 #### Sample Successful Response
 ```
-x
+{
+    "id": "ed0e9135-ef2e-4df9-be99-d7b5d23d9403",
+    "userName": "mary",
+    "name": "Mary Kane",
+    "email": "mary@gmail.com",
+    "status": "PENDING",
+    "createdBy": "API",
+    "creationDate": "2018-05-12T18:59:55.433+0000",
+    "modifiedBy": "API",
+    "modificationDate": "2018-05-12T18:59:55.433+0000",
+    "password": "dummy",
+    "passwordSalt": "salt"
+}
 ```
 #### Sample Error Response
 ```
