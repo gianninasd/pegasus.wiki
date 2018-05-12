@@ -20,6 +20,7 @@ Perform a POST to the path below with a json object using the fields specified b
 ```
 
 #### Sample Successful Response
+This will be a full user object
 ```
 {
     "id": "ed0e9135-ef2e-4df9-be99-d7b5d23d9403",
