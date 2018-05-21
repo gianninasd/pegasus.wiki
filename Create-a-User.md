@@ -8,6 +8,7 @@ Perform a POST to the path below with a json object using the fields specified b
 |name|STRING|Yes|1-50||
 |email|STRING|Yes|1-255||
 |status|STRING|Yes|1-10|Enumeration, must be one of these: ENABLED, PENDING, DISABLED|
+|password|STRING|Yes|8-50|Must be alphanumeric, contain at least 1 uppercase and 1 lowercase character|
 
 #### Sample Request
 ```
@@ -15,7 +16,8 @@ Perform a POST to the path below with a json object using the fields specified b
     "userName": "mary",
     "name": "Mary Kane",
     "email": "mary@gmail.com",
-    "status": "PENDING"
+    "status": "PENDING",
+    "password": "clearText"
 }
 ```
 
@@ -31,9 +33,7 @@ This will be a full user object
     "createdBy": "API",
     "creationDate": "2018-05-12T18:59:55.433+0000",
     "modifiedBy": "API",
-    "modificationDate": "2018-05-12T18:59:55.433+0000",
-    "password": "dummy",
-    "passwordSalt": "salt"
+    "modificationDate": "2018-05-12T18:59:55.433+0000"
 }
 ```
 #### Sample Error Response
