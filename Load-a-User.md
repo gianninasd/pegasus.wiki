@@ -9,6 +9,8 @@ Perform a GET on the path below using a valid id and a user object will be retur
     "email": "mary@gmail.com",
     "status": "ENABLED",
     "createdBy": "SYSTEM",
-    "creationDate": "2018-04-22T03:26:00.000+0000"
+    "creationDate": "2018-04-22T03:26:00.000+0000",
+    "modifiedBy": "SYSTEM",
+    "modificationDate": "2018-04-22T03:26:00.000+0000"
 }
 ```
