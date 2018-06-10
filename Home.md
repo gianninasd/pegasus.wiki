@@ -5,4 +5,4 @@ This is an experimental micro-service that defines APIs to create and manage sim
 #### API Reference
 * [Load a user](https://github.com/gianninasd/pegasus/wiki/Load-a-User)
 * [Create a user](https://github.com/gianninasd/pegasus/wiki/Create-a-User)
-* Update a user
+* [Update a user](https://github.com/gianninasd/pegasus/wiki/Update-a-User)
